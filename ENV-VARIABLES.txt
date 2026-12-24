@@ -1,0 +1,5 @@
+Add these as GitHub repo Secrets: Settings > Secrets and variables > Actions > New repository secret.
+Only public/browser-safe values belong here. NEVER add SUPABASE_SERVICE_ROLE_KEY, EMAILJS_PRIVATE_KEY, or CRON_SECRET to GitHub Pages.
+
+[STRIPPED 94 bytes]        (Template 1: booking request to Nick + approved to customer)
+NEXT_PUBLIC_EMAILJS_REMINDER_TEMPLATE_ID=  (Template 2: denied/rescheduled from Admin; reminders/digest cron runs only on Vercel)
