@@ -1,0 +1,12 @@
+Copy these names into Vercel > Project Settings > Environment Variables, with your own values. Never commit real keys to GitHub.
+
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+BARBER_EMAIL=iiconicauto@gmail.com
+NEXT_PUBLIC_EMAILJS_SERVICE_ID=
+NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=
+NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=        (Template 1: booking request to Nick + approved to customer)
+NEXT_PUBLIC_EMAILJS_REMINDER_TEMPLATE_ID=  (Template 2: reminders, denied, rescheduled, Nick day-before digest)
+EMAILJS_PRIVATE_KEY=
+CRON_SECRET=  (any long random string you invent)
