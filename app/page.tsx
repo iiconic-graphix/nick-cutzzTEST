@@ -1,4 +1,0 @@
-import Link from 'next/link';import Services from '@/components/Services';import HeroVideo from '@/components/HeroVideo';import {SITE} from '@/lib/site';
-export default function Home(){return <main><section className="hero"><HeroVideo/><div><p className="gold">Men / Ladies Trim and Shave and Much More.</p><h1>CERTIFIED BARBER IN KINGSTON</h1><h2>#1 Barber located at Three Mile Tavares Gardens, Kingston.</h2><p>📍 {SITE.location}</p><Link className="btn" href="/book">Book Now</Link><p><a href={SITE.instagram}>Instagram</a> · <a href={SITE.tiktok}>TikTok</a></p></div></section>
-<section className="section"><h2>Featured Services</h2><Services/></section>
-<section className="section"><h2>Ready for a fresh cut?</h2><p>📍 {SITE.location}</p><Link className="btn" href="/book">Book Your Appointment</Link></section></main>}
